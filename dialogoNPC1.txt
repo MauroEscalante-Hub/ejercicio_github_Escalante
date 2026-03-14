@@ -1,3 +1,5 @@
 Hola buenas tardes
 Aguante Boca
 Queres agua?
+
+["dialogoNPC-NO"]
